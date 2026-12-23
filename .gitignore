@@ -1,0 +1,10 @@
+node_modules/
+# Sesión de WhatsApp: equivale a estar conectado a la cuenta. Nunca la publiques.
+sessao/
+.env
+salida/
+saida/
+*.log
+.claude/
+.DS_Store
+dist/
